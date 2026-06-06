@@ -4,7 +4,7 @@ from sqlalchemy.orm import declarative_base, sessionmaker
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql://opensource@localhost/opensourcemate",
+    "postgresql://opensource:opensource@localhost/opensourcemate",
 )
 
 engine = create_engine(DATABASE_URL)
